@@ -17,12 +17,12 @@ function lancerQuiz() {
     ]
 
     let reponses = [
-        ["noctis","noctis lucis caelum"],
-        ["nashor","baron nashor"],
-        ["zelda", "princesse zelda"],
-        ["connor"],
-        ["umbrella","umbrella corporation"],
-        ["scorpion"]
+        ["noctis","Noctis","noctis lucis caelum"],
+        ["nashor","Nashor","baron nashor","Baron nashor"],
+        ["zelda", "princesse zelda","Zelda"],
+        ["connor","Connor"],
+        ["umbrella","umbrella corporation","Umbrella"],
+        ["scorpion","Scorpion"]
     ]
 
 
@@ -38,5 +38,16 @@ function lancerQuiz() {
             alert("Faux !")
     }
 }
+
+    if (score >= 4) {
+        alert(`Felicitation ton score est de ${score} / ${questions.length}`)
+    }
+    else if (score >= 2) {
+        alert(`Pas mal ! Ton score final est de ${score} / ${questions.length}`)
+    }
+    else {
+        alert(`Dommage, réessaie ! Ton score final est de ${score} / ${questions.length}`)
+    }
+
 
 }

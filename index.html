@@ -4,16 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz Jeux Vidéos</title>
+    <title>Jeux</title>
     <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
+    <script src="quiz.js" defer></script>
+    <script src="shifumi.js" defer></script>
+    <script src="plusmoins.js" defer></script>
 </head>
 
 <body>
 
     <main>
-        <h1>Quiz Jeux Vidéo</h1>
-        <button onclick="lancerQuiz">Lancer le quiz</button>
+        <h1>Jeux</h1>
+        <div>
+            <h2>Quiz Jeux Vidéos</h2>
+            <button onclick="lancerQuiz()">Lancer le quiz</button>
+        </div>
+
+        <div>
+            <h2>Shifumi</h2>
+            <button onclick="lancerShifumi()">Lancer le Shifumi</button>
+        </div>
+
+        <div>
+            <h2>C’est plus, c’est moins </h2>
+            <button onclick="plusOuMoins()">Lancer le jeu</button>
+        </div>
     </main>
 
 </body>
