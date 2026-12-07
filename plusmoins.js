@@ -29,7 +29,7 @@ function plusOuMoins() {
         let proposition = prompt(`Essai ${i}/5 : Devinez le nombre entre 1 et 20`)
 
         if (proposition == nombresMystere) {
-            alert(`Bravo ! Vous avez trouvé le nombre ${nombreMystere} en ${i} essai(s)!`)
+            alert(`Bravo ! Vous avez trouvé le nombre ${nombresMystere} en ${i} essai(s)!`)
 
         }
         else if (proposition < nombresMystere) {
